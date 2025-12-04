@@ -2,22 +2,39 @@ import React from "react";
 import { Link, Outlet, useNavigate } from "react-router-dom";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import axios from "axios";
+import "../../css/dashboard.css";
 
 const Dashboard = () => {
   const navigate = useNavigate();
   axios.defaults.withCredentials = true;
+
   const handleLogout = () => {
+    const token = localStorage.getItem("jwtToken"); // Get JWT token from storage
+
     axios
-      .get("http://localhost:3000/auth/logout")
+      .post(
+        "http://localhost:8080/api/auth/logout",
+        {},
+        {
+          headers: {
+            Authorization: `Bearer ${token}`, // Pass token in the header
+          },
+        }
+      )
       .then((result) => {
-        if (result.data.Status) {
-          navigate("/adminLogin");
+        if (result.status === 200 ) {
+          localStorage.removeItem("token"); // Remove token from local storage
+          navigate("/adminLogin"); // Redirect to login page
         } else {
           alert(result.data.Error);
         }
       })
-      .catch((err) => console.log(err));
+      .catch((err) => {
+        console.error(err);
+        alert("An error occurred during logout.");
+      });
   };
+
   return (
     <div className="container-fluid">
       <div className="row flex-nowrap">
@@ -27,9 +44,7 @@ const Dashboard = () => {
               to="/dashboard"
               className="d-flex align-items-center pd-3 mb-md-1 mt-md-3 me-md-auto text-white text-decoration-none"
             >
-              <span className="fs-5 fw-bolder d-none d-sm-inline">
-                Admin Menu
-              </span>
+              <span className="fs-5 fw-bolder d-none d-sm-inline">HR Menu</span>
             </Link>
 
             <ul
@@ -39,9 +54,9 @@ const Dashboard = () => {
               <li className="w-100">
                 <Link
                   to="/dashboard"
-                  className="nav-link text-white px-0 aligne-middle"
+                  className="nav-link text-white px-0 align-middle"
                 >
-                  <i className="fs-4 bi-speedometer ms-2"></i>
+                  <i className="fs-4 bi-house-door ms-2"></i>
                   <span className="ms-2 d-none d-sm-inline">Dashboard</span>
                 </Link>
               </li>
@@ -50,19 +65,37 @@ const Dashboard = () => {
                   to="/dashboard/employee"
                   className="nav-link px-0 align-middle text-white"
                 >
-                  <i className="fs-4 bi-people ms-2"></i>
-                  <span className="ms-2 d-none d-sm-inline">
-                    Manage Employees
-                  </span>
+                  <i className="fs-4 bi-person-workspace ms-2"></i>
+                  <span className="ms-2 d-none d-sm-inline">Manage Employees</span>
                 </Link>
               </li>
               <li className="w-100">
                 <Link
-                  to="/dashboard/category"
+                  to="/dashboard/leaves"
                   className="nav-link px-0 align-middle text-white"
                 >
-                  <i className="fs-4 bi-columns ms-2"></i>
-                  <span className="ms-2 d-none d-sm-inline">Category</span>
+                  <i className="fs-4 bi-calendar ms-2"></i>
+                  <span className="ms-2 d-none d-sm-inline">Leave Management</span>
+                </Link>
+              </li>
+
+              <li className="w-100">
+                <Link
+                  to="/dashboard/timesheet"
+                  className="nav-link px-0 align-middle text-white"
+                >
+                  <i className="fs-4 bi-clock ms-2"></i>
+                  <span className="ms-2 d-none d-sm-inline">Timesheet</span>
+                </Link>
+              </li>
+
+              <li className="w-100">
+                <Link
+                  to="/dashboard/evaluation"
+                  className="nav-link px-0 align-middle text-white"
+                >
+                  <i className="fs-4 bi-file-earmark-check ms-2"></i>
+                  <span className="ms-2 d-none d-sm-inline">Evaluation</span>
                 </Link>
               </li>
 
@@ -71,7 +104,7 @@ const Dashboard = () => {
                   to="/dashboard/profile"
                   className="nav-link px-0 align-middle text-white"
                 >
-                  <i className="fs-4 bi-person ms-2"></i>
+                  <i className="fs-4 bi-person-circle ms-2"></i>
                   <span className="ms-2 d-none d-sm-inline">Profile</span>
                 </Link>
               </li>

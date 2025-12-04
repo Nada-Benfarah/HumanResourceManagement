@@ -1,0 +1,95 @@
+/* Main container for the page */
+.timesheet-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7fc;
+}
+
+/* Title of the page */
+.timesheet-title {
+  text-align: center;
+  color: #333;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Table container */
+.timesheet-table {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 20px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #4caf50;
+  color: white;
+  font-size: 1rem;
+}
+
+td {
+  color: #555;
+}
+
+/* Status Colors */
+.status {
+  font-weight: bold;
+}
+
+.status.pending {
+  color: #ffc107;
+}
+
+.status.approved {
+  color: #28a745;
+}
+
+.status.rejected {
+  color: #dc3545;
+}
+
+/* Action buttons */
+.actions button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.approve-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+.reject-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Loading spinner */
+.loading {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #333;
+}

@@ -1,0 +1,91 @@
+/* Étendre la largeur de la barre latérale */
+.bg-dark {
+    background: linear-gradient(180deg, #1e7e34, #34baee); /* Dégradé vert */
+    width: 250px; /* Augmenter la largeur */
+    transition: width 0.3s ease-in-out;
+}
+
+/* Effet d'agrandissement de la barre latérale au survol */
+.bg-dark:hover {
+    width: 300px; /* Agrandir la largeur */
+}
+
+/* Modifier l'apparence des liens au survol */
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    padding: 12px 15px; /* Augmenter l'espacement autour des liens */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    transition: background-color 0.3s, padding-left 0.3s;
+}
+
+/* Effet au survol d'un lien */
+.nav-link:hover {
+    background-color: rgba(111, 188, 250, 0.915); /* Effet de survol */
+    padding-left: 30px; /* Décalage pour l'effet visuel */
+}
+
+/* Icônes plus grandes et plus visibles */
+.nav-link i {
+    font-size: 20px;
+    margin-right: 10px; /* Espacement entre l'icône et le texte */
+    transition: transform 0.3s;
+}
+
+/* Animation des icônes au survol */
+.nav-link:hover i {
+    transform: scale(1.2); /* Agrandir l'icône au survol */
+}
+
+/* Améliorer l'alignement et l'espacement des éléments */
+.nav-pills {
+    padding: 20px 0;
+    list-style: none;
+}
+
+.nav-pills li {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Ajouter un effet d'ombre */
+.nav-pills li {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Sous-menus (si ajoutés plus tard) */
+.sub-menu {
+    display: none;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.nav-link.active + .sub-menu {
+    display: block;
+}
+
+.sub-menu li {
+    padding: 8px 0;
+}
+
+/* CSS pour le fond du Dashboard */
+body {
+    background-image: url('https://st2.depositphotos.com/2836751/10307/i/450/depositphotos_103079200-stock-photo-businessman-points-to-icon-hr.jpg');
+    background-size: cover; /* Couvre toute la surface de la page */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Ne pas répéter l'image */
+    height: 100vh; /* Assure que le fond couvre toute la hauteur de la page */
+    margin: 0; /* Supprime les marges par défaut */
+    padding: 0; /* Supprime les paddings par défaut */
+}
+
+html,  body {
+    height: 90%; /* Pour éviter que l'image ne se déforme sur les petites résolutions */
+}
+
+/* Style spécifique pour le conteneur du Dashboard */
+h4 {
+    color: white;
+}

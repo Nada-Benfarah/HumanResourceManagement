@@ -1,0 +1,109 @@
+/* Style général pour la page */
+.edit-employee-container {
+    background-color: #f4f7fc; /* Couleur de fond douce pour la page */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 20px;
+  }
+  
+  /* Titre */
+  h3 {
+    color: #1e7e34;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* Formulaire */
+  .edit-employee-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  label {
+    font-weight: 500;
+    color: #333;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+  }
+  
+  input:focus, select:focus {
+    border-color: #1e7e34;
+    outline: none;
+    box-shadow: 0 0 5px rgba(30, 126, 52, 0.5);
+  }
+  
+  /* Message d'erreur */
+  .error-message {
+    color: red;
+    font-size: 0.875rem;
+  }
+  
+  /* Boutons */
+  button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Bouton Mettre à jour avec dégradé */
+  button[type="submit"] {
+    background: linear-gradient(45deg, #1e7e34, #4caf50);
+    color: white;
+  }
+  
+  button[type="submit"]:hover {
+    background: linear-gradient(45deg, #4caf50, #1e7e34);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Bouton Annuler */
+  button[type="button"] {
+    background-color: #dcdcdc;
+    color: #f3ecec;
+  }
+  
+  button[type="button"]:hover {
+    background-color: #c0c0c0;
+  }
+  
+  /* Espacement entre les boutons */
+  button + button {
+    margin-left: 10px;
+  }
+  
+  /* Texte de chargement et d'erreur */
+  .loading, .error {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 20px;
+  }
+  
+  .loading {
+    color: #4caf50; /* Couleur verte pour le chargement */
+  }
+  
+  .error {
+    color: rgb(255, 89, 0);
+  }
+  

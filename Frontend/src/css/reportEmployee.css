@@ -1,0 +1,112 @@
+.report-page {
+    font-family: 'Roboto', sans-serif;
+    padding: 8px;  /* Réduire le padding */
+    background-color: #f4f4f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 900px; /* Augmenter la largeur maximale */
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto; /* Ajuste la hauteur selon le contenu */
+  }
+  
+  .report-header {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+  }
+  
+  .report-header h2 {
+    font-size: 1.2rem; /* Taille réduite */
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .user-name {
+    font-size: 1rem; /* Réduire la taille de la police */
+    font-weight: bold;
+    color: #1976d2;
+    margin-bottom: 5px;
+  }
+  
+  .user-score {
+    font-size: 0.9rem; /* Réduire la taille de la police */
+    color: #444;
+  }
+  
+  .user-score strong {
+    color: #388e3c;
+  }
+  
+  .graph-section {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-top: 10px;
+    text-align: center;
+    width: 100%; /* Prendre toute la largeur disponible */
+    max-width: 900px; /* Optionnel : vous pouvez ajuster la largeur maximale du graphique */
+  }
+  
+  
+  .loading,
+  .error {
+    font-size: 0.9rem; /* Réduire la taille du texte */
+    color: #ff7043;
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  /* Réduire la taille des tooltips dans le graphique */
+  .chartjs-tooltip {
+    font-size: 0.8rem; /* Taille réduite des tooltips */
+  }
+  
+  .export-buttons {
+    display: flex;
+    justify-content: center; /* Centre les boutons horizontalement */
+    align-items: center; /* Centre les boutons verticalement */
+    gap: 20px; /* Espacement entre les boutons */
+    margin-top: 10px; /* Espacement au-dessus des boutons */
+  }
+  
+  .export-buttons .btn {
+    padding: 3px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase; /* Mise en majuscule du texte */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .export-buttons .btn-primary {
+    background-image: linear-gradient(to right, #1976d2, #34baee); /* Dégradé de bleu */
+    color: white;
+  }
+  
+  .export-buttons .btn-primary:hover {
+    background-image: linear-gradient(to right, #34baee, #1976d2); /* Inverse le dégradé lors du survol */
+    transform: translateY(-2px); /* Effet de survol */
+  }
+  
+  .export-buttons .btn-primary:active {
+    transform: translateY(2px); /* Effet au clic */
+    background-image: linear-gradient(to right, #3289b2, #32b0b2); /* Changer la couleur sur l'action */
+  }
+  
+  

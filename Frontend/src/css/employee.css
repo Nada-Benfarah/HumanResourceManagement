@@ -1,0 +1,176 @@
+.employee-container {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Fond vert pour la page */
+.employee-container {
+  background-color: #f0f8f0; /* couleur verte très claire en fond */
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Couleur du titre */
+.employee-container h3 {
+  color: #080808; /* Couleur verte */
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+}
+
+/* Style du bouton Ajouter un employé */
+.employee-container .btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.employee-container .btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+/* Formulaire d'édition */
+.edit-form h4 {
+  color: #28a745; /* Couleur verte */
+  margin-bottom: 10px;
+}
+
+/* Style pour le formulaire */
+.edit-form .form-group label {
+  font-weight: bold;
+  color: #333;
+}
+
+.edit-form .form-control {
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.edit-form button {
+  margin-top: 10px;
+}
+
+/* Style pour la table des employés */
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.employee-table th, .employee-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.employee-table th {
+  background-color: #28a745;
+  color: white;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+.employee-table .edit-btn, .employee-table .delete-btn {
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.employee-table .edit-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.employee-table .edit-btn:hover {
+  background-color: #0056b3;
+}
+
+.employee-table .delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+}
+
+.employee-table .delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* Messages d'erreur */
+.error {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+
+.loading {
+  font-size: 1.2rem;
+  color: #28a745;
+  text-align: center;
+}
+
+.no-data {
+  color: #888;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+
+
+
+/* Style pour la page d'édition des employés */
+.edit-employee-container {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.edit-employee-form .form-group {
+  margin-bottom: 20px;
+}
+
+.edit-employee-form input,
+.edit-employee-form select {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+}
+
+.edit-employee-form .btn {
+  width: 100%;
+  padding: 10px;
+  font-size: 1.1rem;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}

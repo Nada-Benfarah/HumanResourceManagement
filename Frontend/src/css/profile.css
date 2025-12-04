@@ -1,0 +1,72 @@
+/* Conteneur principal du profil */
+.profile-container {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding-top: 50px;
+  }
+  
+  /* Card de profil */
+  .profile-card {
+    border-radius: 15px;
+    background-color: #ffffff;
+    padding: 20px;
+  }
+  
+  .card-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #343a40;
+  }
+  
+  .profile-info {
+    font-size: 1.1rem;
+    color: #495057;
+  }
+  
+  .profile-info p {
+    margin-bottom: 12px;
+  }
+  
+  .profile-info strong {
+    color: #007bff;
+  }
+  
+  /* Bouton modifier le profil */
+  button.w-100 {
+    font-size: 1.1rem;
+    margin-top: 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: 500;
+    padding: 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  button.w-100:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Alert en cas d'erreur */
+  .alert {
+    font-size: 1.1rem;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  /* Styles responsive pour mobile */
+  @media (max-width: 768px) {
+    .profile-container {
+      padding-top: 30px;
+    }
+  
+    .card-title {
+      font-size: 1.8rem;
+    }
+  
+    .profile-info p {
+      font-size: 1rem;
+    }
+  }
+  
